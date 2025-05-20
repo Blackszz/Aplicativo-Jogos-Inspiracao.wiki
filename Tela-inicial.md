@@ -1,4 +1,3 @@
-# Tela inicial
 
 # 1. Widgets de texto:
  Usamos o widget de texto na tela inicial para mostrar qual página que é e o nome do respectivos jogo que está sendo mostrado.
