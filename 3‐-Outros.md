@@ -1,3 +1,4 @@
+
 # 3.1- Mapa de interação:
  As interações usadas foram as de sobreposição de menu, para o carrossel de imagens, trocar de página para ir á tela de informações, e Scroll para rolar a tela e ver o restante das informações.
 
@@ -5,3 +6,4 @@
 
 # 3.2- Vídeo:
 
+https://github.com/user-attachments/assets/cf041a74-aa57-4087-99ec-d9fb6fabd6a1
