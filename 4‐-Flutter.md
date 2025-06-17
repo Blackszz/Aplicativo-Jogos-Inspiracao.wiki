@@ -9,9 +9,10 @@ Na tela de informações dos jogos temos um fundo azul de mesma coloração, uma
 
 # Widgets utilizados:
  
-## Pagina 1:
+## Tela Inicial:
+ 
 
-## Pagina 2:
+## Tela Informações:
 
 ## Widgets em comum:
 - Icone do usuário: utilizado para representar um usuário.
