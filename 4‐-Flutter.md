@@ -1,4 +1,4 @@
-#4.1- Aplicativo Flutter:
+# 4.1- Aplicativo Flutter:
 No aplicativo fizemos duas telas uma onde está aparece qual jogo queremos selecionar e outra apresentando a descrição do jogo.
 
 # Tela Inicial:
@@ -10,14 +10,21 @@ Na tela de informações dos jogos temos um fundo azul de mesma coloração, uma
 # 4.2-Widgets utilizados:
  
 ## Tela Inicial:
- 
+Widgets de texto:
+Widgets de imagem:
+Widgets de botão:
 
 ## Tela Informações:
+Widgets de texto:
+Widgets de imagem:
+Widgets de botão:
 
 ## Widgets em comum:
-- Icone do usuário: utilizado para representar um usuário.
+Widgets de texto:
+Widgets de imagem:
+Widgets de botão:
 
-#4.3-vídeo:
+# 4.3- vídeo:
 
 
 
