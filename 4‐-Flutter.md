@@ -16,25 +16,26 @@ Na tela de informações dos jogos temos um fundo azul de mesma coloração, uma
 
 ## Tela Inicial:
 
-Widgets de texto: utilizamos widgets de texto para colocar o título da página e o nome do jogo. <br>
-
-Widgets de imagem: utilizamos imagens por network, não necessitando baixar na aplicação as imagens para representar os jogos.<br>
-
+Widgets de texto: utilizamos widgets de texto para colocar o título da página e o nome do jogo, Direção/Produção, Empresa/Studio, Gênero, Lançamento, Sinopse, Elenco, Galeria de imagens, Trailer, Site Oficial e Rede Social. Para colocar as informações criamos uma classe (jogos) com todos os atributos necessários para alterar dependendo da imagem escolhida.<br>
 Widgets de botão: utilizamos o método OnTap() para, quando clicado, executar um navigator.push quando clicado em uma imagem para encaminhar à página do jogo escolhido.<br>
 
 ## Tela Informações:
 
-Widgets de texto:
-Widgets de imagem:
-Widgets de botão:
+Widgets de texto: utilizamos widgets de texto para colocar o título da página, nome do jogo,. <br>
+Widgets de botão: utilizamos o método OnTap() para, quando clicado, executar um navigator.Pop quando clicado em uma imagem para encaminhar à página anterior.<br>
+Widget de scroll: utilizamos o método scroll
 
 ## Widgets em comum:
+Widgets de imagem: utilizamos imagens por network, não necessitando baixar na aplicação as imagens para representar os jogos e a galeria de imagens.<br>
+# 4.3 - código:
 
-Widgets de texto:
-Widgets de imagem:
-Widgets de botão:
+Main: Página inicial do flutter irá mandar rodar o arquivo/classe home ao inicializar.<br>
 
-# 4.3 - vídeo:
+Home: Apresenta as informações da tela inicial.<br>
+
+Jogos: Possui todos os atributos para utilizar na atualização das informações dos jogos.<br>
+     
+# 4.4 - vídeo:
 
 
 
