@@ -39,3 +39,6 @@ Jogos: Possui todos os atributos para utilizar na atualização das informaçõe
 
 
 
+https://github.com/user-attachments/assets/a17121bd-0d2f-4585-aebe-10639390ec41
+
+
